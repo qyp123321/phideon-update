@@ -1,7 +1,7 @@
 {
-  "version": "5.1",
-  "url": "https://aka.doubaocdn.com/s/FxYwKIeWwR",
-  "size": 12120846,
-  "sha256": "087fd89391bef49a3c7d460343db5f26bc7ff1b38ba0271b8a74aa40d31e90bd",
-  "note": "辉昂 3D 手机版 v5.1（与 APK 内置版一致；后续发新版改这里：version + 新上传的 url/size/sha256）"
+  "version": "5.2",
+  "url": "https://aka.doubaocdn.com/s/vYwFYZoNy3",
+  "size": 12125753,
+  "sha256": "2ad7fb6094514ccfb25530b27cea3a16a10e5be5cda81db36e154dc078ed8344",
+  "note": "辉昂 3D 手机版 v5.2：左侧栏布局（按钮/进度全在左，车辆与测试场画面在右）+ 真实物理引擎（4 轮 Pacejka 轮胎 / 载荷转移 / 摩擦圆 / ABS / ESP）"
 }
