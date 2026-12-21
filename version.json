@@ -1,7 +1,7 @@
 {
   "version": "5.1",
-  "url": "https://aka.doubaocdn.com/s/QIay3UQ5N7",
-  "size": 12119115,
-  "sha256": "12292e8177c72d0de8ca6358d9e1af9d05ecd6f437354bb9962271f955e4ca7e",
-  "note": "辉昂 3D 手机版 v5.1（内置同版本，后续更新改这里）"
+  "url": "https://aka.doubaocdn.com/s/FxYwKIeWwR",
+  "size": 12120846,
+  "sha256": "087fd89391bef49a3c7d460343db5f26bc7ff1b38ba0271b8a74aa40d31e90bd",
+  "note": "辉昂 3D 手机版 v5.1（与 APK 内置版一致；后续发新版改这里：version + 新上传的 url/size/sha256）"
 }
