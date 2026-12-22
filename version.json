@@ -1,7 +1,7 @@
 {
-  "version": "5.2",
-  "url": "https://aka.doubaocdn.com/s/vYwFYZoNy3",
-  "size": 12125753,
-  "sha256": "2ad7fb6094514ccfb25530b27cea3a16a10e5be5cda81db36e154dc078ed8344",
-  "note": "辉昂 3D 手机版 v5.2：左侧栏布局（按钮/进度全在左，车辆与测试场画面在右）+ 真实物理引擎（4 轮 Pacejka 轮胎 / 载荷转移 / 摩擦圆 / ABS / ESP）"
+  "version": "5.3",
+  "url": "https://aka.doubaocdn.com/s/TBhydPlA0J",
+  "size": 10736488,
+  "sha256": "3e6d38500d81e8a23f4b9e2df21abdd8a9b3d97a05147f1dd456f9e70bd23696",
+  "note": "辉昂 3D 手机版 v5.3：内饰修复——内后视镜重影去掉、多余 3 块 NAVIGATION 地图屏取消、空调面板/挡把重复清理、内饰整体上移 +8cm 贴合车顶"
 }
